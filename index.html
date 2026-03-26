@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Ivory Grand Hotel — Luxury Accommodation & Fine Dining</title>
+  <meta name="description" content="Experience unparalleled luxury at The Ivory Grand Hotel. Elegant rooms, world-class dining, spa & wellness, and bespoke hospitality." />
+  <meta property="og:title" content="The Ivory Grand Hotel" />
+  <meta property="og:description" content="Luxury accommodation, fine dining, and spa experiences." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#" class="logo">The Ivory <em>Grand</em></a>
+    <div class="nav-links">
+      <a href="#rooms">Rooms</a>
+      <a href="#dining">Dining</a>
+      <a href="#spa">Spa</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#booking">Book Now</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=80">
+      <source src="https://videos.pexels.com/video-files/3773486/3773486-hd_1920_1080_30fps.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Where Elegance Meets Tranquility</h1>
+      <div class="hero-divider"></div>
+      <p>Discover a sanctuary of refined luxury in the heart of the city. Every detail curated for an unforgettable stay.</p>
+    </div>
+    <div class="booking-widget">
+      <div class="booking-field">
+        <label>Check-in</label>
+        <input type="date" />
+      </div>
+      <div class="booking-field">
+        <label>Check-out</label>
+        <input type="date" />
+      </div>
+      <div class="booking-field">
+        <label>Guests</label>
+        <select>
+          <option>1 Guest</option>
+          <option>2 Guests</option>
+          <option>3 Guests</option>
+          <option>4+ Guests</option>
+        </select>
+      </div>
+      <button class="btn-book">Check Availability</button>
+    </div>
+  </section>
+
+  <!-- Rooms & Suites -->
+  <section id="rooms" class="rooms section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Accommodation</span>
+        <h2>Rooms & Suites</h2>
+        <p>Each room is a masterpiece of comfort and sophistication, designed to offer a restful retreat.</p>
+      </div>
+      <div class="rooms-grid">
+        <div class="room-card reveal">
+          <div class="room-card-img">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d955f4c20?w=600&q=80" alt="Deluxe Room" />
+            <div class="room-card-price">$320 / night</div>
+          </div>
+          <div class="room-card-body">
+            <h3>Deluxe Room</h3>
+            <p>Spacious elegance with city views, king-size bed, and marble-clad bathroom.</p>
+            <div class="room-amenities">
+              <span>King Bed</span><span>City View</span><span>45 sqm</span><span>Free Wi-Fi</span>
+            </div>
+          </div>
+        </div>
+        <div class="room-card reveal">
+          <div class="room-card-img">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80" alt="Premier Suite" />
+            <div class="room-card-price">$520 / night</div>
+          </div>
+          <div class="room-card-body">
+            <h3>Premier Suite</h3>
+            <p>A generous living space with separate lounge, panoramic views, and butler service.</p>
+            <div class="room-amenities">
+              <span>Living Room</span><span>Panoramic View</span><span>78 sqm</span><span>Butler Service</span>
+            </div>
+          </div>
+        </div>
+        <div class="room-card reveal">
+          <div class="room-card-img">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="Royal Penthouse" />
+            <div class="room-card-price">$980 / night</div>
+          </div>
+          <div class="room-card-body">
+            <h3>Royal Penthouse</h3>
+            <p>The pinnacle of luxury — private terrace, jacuzzi, and 360° skyline views.</p>
+            <div class="room-amenities">
+              <span>Terrace</span><span>Private Jacuzzi</span><span>140 sqm</span><span>24/7 Concierge</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dining -->
+  <section id="dining" class="dining section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Culinary Excellence</span>
+        <h2>Dining Experiences</h2>
+        <p>From refined tasting menus to casual elegance, every meal is a celebration.</p>
+      </div>
+      <div class="dining-grid">
+        <div class="dining-card reveal">
+          <div class="dining-card-img">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="The Gold Leaf Restaurant" />
+          </div>
+          <h3>The Gold Leaf</h3>
+          <p>Award-winning fine dining with a seasonal, farm-to-table tasting menu.</p>
+        </div>
+        <div class="dining-card reveal">
+          <div class="dining-card-img">
+            <img src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=600&q=80" alt="Ivory Lounge Bar" />
+          </div>
+          <h3>Ivory Lounge</h3>
+          <p>Craft cocktails, rare vintages, and live jazz in an intimate setting.</p>
+        </div>
+        <div class="dining-card reveal">
+          <div class="dining-card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Terrace Café" />
+          </div>
+          <h3>Terrace Café</h3>
+          <p>All-day dining al fresco — artisan pastries, brunch, and afternoon tea.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spa -->
+  <section id="spa" class="spa section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Rejuvenation</span>
+        <h2>Spa & Wellness</h2>
+        <p>A holistic sanctuary designed to restore body, mind, and spirit.</p>
+      </div>
+      <div class="spa-layout reveal">
+        <div class="spa-image">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80" alt="Spa interior" />
+        </div>
+        <div class="spa-content">
+          <div class="spa-treatments">
+            <div class="treatment">
+              <h4>Hot Stone Therapy</h4>
+              <p>Heated basalt stones melt away tension, promoting deep relaxation and circulation. 90 min — $180</p>
+            </div>
+            <div class="treatment">
+              <h4>Royal Gold Facial</h4>
+              <p>24-karat gold-infused treatment that firms, brightens, and revitalizes the skin. 60 min — $220</p>
+            </div>
+            <div class="treatment">
+              <h4>Aromatherapy Massage</h4>
+              <p>Custom-blended essential oils paired with expert techniques for total serenity. 75 min — $160</p>
+            </div>
+            <div class="treatment">
+              <h4>Hydrotherapy Circuit</h4>
+              <p>Steam, plunge pool, and rain shower journey to invigorate the senses. 120 min — $140</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="gallery section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Visual Journey</span>
+        <h2>Gallery</h2>
+        <p>Glimpses of the world that awaits you at The Ivory Grand.</p>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80" alt="Hotel exterior" />
+          <div class="gallery-overlay"><span>⤢</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d955f4c20?w=600&q=80" alt="Room interior" />
+          <div class="gallery-overlay"><span>⤢</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" alt="Pool area" />
+          <div class="gallery-overlay"><span>⤢</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80" alt="Hotel lobby" />
+          <div class="gallery-overlay"><span>⤢</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80" alt="Suite bathroom" />
+          <div class="gallery-overlay"><span>⤢</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=600&q=80" alt="Dining setup" />
+          <div class="gallery-overlay"><span>⤢</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=600&q=80" alt="Infinity pool" />
+          <div class="gallery-overlay"><span>⤢</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox">
+    <button class="lightbox-close">&times;</button>
+    <button class="lightbox-nav lightbox-prev">&#8249;</button>
+    <button class="lightbox-nav lightbox-next">&#8250;</button>
+    <img src="" alt="Gallery preview" />
+  </div>
+
+  <!-- Reviews -->
+  <section id="reviews" class="reviews section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Guest Experiences</span>
+        <h2>What Our Guests Say</h2>
+        <p>Genuine words from those who have experienced The Ivory Grand.</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"An extraordinary stay from start to finish. The attention to detail is unlike anything I've experienced. The penthouse views alone are worth every penny."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">JW</div>
+            <div class="review-author-info">
+              <strong>James Whitfield</strong>
+              <span>London, United Kingdom</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"The spa was transcendent and the Gold Leaf restaurant served the best meal of our entire trip. We've already booked our return visit."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">SM</div>
+            <div class="review-author-info">
+              <strong>Sofia Martinez</strong>
+              <span>Barcelona, Spain</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-stars">★★★★★</div>
+          <blockquote>"Impeccable service, stunning interiors, and a location that can't be beaten. The Ivory Grand sets the standard for luxury hospitality."</blockquote>
+          <div class="review-author">
+            <div class="review-avatar">AK</div>
+            <div class="review-author-info">
+              <strong>Akira Kobayashi</strong>
+              <span>Tokyo, Japan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking" class="booking-section section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Reservations</span>
+        <h2>Book Your Stay</h2>
+        <p>Reserve your room and begin your luxury experience at The Ivory Grand.</p>
+      </div>
+      <form id="bookingForm" class="booking-form reveal">
+        <div>
+          <label>Full Name</label>
+          <input type="text" placeholder="Your full name" required />
+        </div>
+        <div>
+          <label>Email</label>
+          <input type="email" placeholder="you@email.com" required />
+        </div>
+        <div>
+          <label>Phone</label>
+          <input type="tel" placeholder="+1 (555) 000-0000" />
+        </div>
+        <div>
+          <label>Room Type</label>
+          <select required>
+            <option value="">Select a room</option>
+            <option value="deluxe">Deluxe Room — $320/night</option>
+            <option value="premier">Premier Suite — $520/night</option>
+            <option value="penthouse">Royal Penthouse — $980/night</option>
+          </select>
+        </div>
+        <div>
+          <label>Check-in</label>
+          <input type="date" required />
+        </div>
+        <div>
+          <label>Check-out</label>
+          <input type="date" required />
+        </div>
+        <div class="full-width">
+          <label>Special Requests</label>
+          <textarea placeholder="Late check-in, extra pillows, anniversary setup..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Confirm Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">The Ivory <em>Grand</em></div>
+          <p>A landmark of luxury hospitality, offering world-class accommodation, dining, and wellness since 1998.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="#rooms">Rooms & Suites</a>
+            <a href="#dining">Dining</a>
+            <a href="#spa">Spa & Wellness</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#booking">Reservations</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>123 Grand Boulevard<br>City Center, 10001</p>
+          <p><a href="tel:+15550001234">+1 (555) 000-1234</a></p>
+          <p><a href="mailto:reservations@ivorygrand.com">reservations@ivorygrand.com</a></p>
+        </div>
+        <div>
+          <h4>Location</h4>
+          <div class="footer-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.835434509374!2d-122.4194!3d37.7749!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ2JzI5LjYiTiAxMjLCsDI1JzA5LjgiVw!5e0!3m2!1sen!2sus!4v1" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 The Ivory Grand Hotel. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
